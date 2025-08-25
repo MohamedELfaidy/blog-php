@@ -81,14 +81,8 @@
         @endforelse
     </div>
 
-    <!-- Pagination counter UNDER the posts -->
-    <p class="text-gray-500 text-sm mt-4">
-        Showing {{ $posts->firstItem() }} to {{ $posts->lastItem() }} of {{ $posts->total() }} results
-    </p>
+    <div class="mt-2">
+        {{ $posts->links() }}
+    </div>
 
-    <!-- Pagination links -->
-    <div class="mt-2">{{ $posts->links() }}</div>
-
-
-    <div class="mt-6">{{ $posts->links() }}</div>
 @endsection
